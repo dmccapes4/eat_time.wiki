@@ -1,4 +1,5 @@
 Welcome to the eat_time wiki!
 
-[MVP List](https://github.com/dmccapes4/eat_time/wiki/MVP-List)
-[Database Schema](https://github.com/dmccapes4/eat_time/wiki/Database-Schema)
++[MVP List](https://github.com/dmccapes4/eat_time/wiki/MVP-List)
++[Database Schema](https://github.com/dmccapes4/eat_time/wiki/Database-Schema)
++[Component Hierarchy](https://github.com/dmccapes4/eat_time/wiki/Component-Hierarchy)
