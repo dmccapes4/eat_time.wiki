@@ -7,9 +7,28 @@
 
 **Session Form**
 + SessionFormContainer
- +SessionForm
+ + SessionForm
 
 **Search Form**
 + SearchFormContainer
- +SearchForm
+ + SearchForm
+
+**Recently Viewed**
++ RecentlyViewedContainer
+ + RecentlyViewedList
+  + RecentlyViewedListItem
+
+**Restaurant List**
++ RestaurantListContainer
+ + RestaurantList
+  + RestaurantListItem
+
+**Search Results**
++ SearchResultsSidebarFormContainer
+ + SearchResultsSidebarForm
++ SearchResultsRestaurantListContainer
+ + SearchResultsRestaurantList
+  + SearchResultsRestaurantListItem
+
+
 
