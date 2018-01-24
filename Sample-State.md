@@ -1,4 +1,4 @@
-`users: {
+```users: {
   1: {
     username: 'Dylan',
     id: 1,
@@ -14,6 +14,7 @@
     reviews: [1]
   }
 },
+
 restaurants: {
   1: {
     name: 'Davis Sushi',
@@ -86,4 +87,4 @@ reviews: {
     title: "Great sushi!",
     body: "All you can eat sushi for a great price!"
   }
-}`
+}```
