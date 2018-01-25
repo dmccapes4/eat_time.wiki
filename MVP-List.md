@@ -6,14 +6,14 @@
 
 **4. Create and search restaurants**
 
-**5. Reservations **
+**5. Reservations**
 
 * Users can create, view (index and show), and edit reservations.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**6. Ratings/reviews **
+**6. Ratings/reviews**
 
 * Users can rate and review restaurants that they have completed reservations with.
 * These ratings and reviews can be viewed and edited.
@@ -21,7 +21,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**7. Favorites **
+**7. Favorites**
 
 * Users can select, view and edit their list of favorite restaurants.
 * Adequate styling
