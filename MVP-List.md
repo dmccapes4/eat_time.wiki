@@ -1,1 +1,26 @@
-MVP List:
+**1. New account creation login, and gust/demo login**
+
+**2. A production README**
+
+**3. Hosting on Heroku**
+
+**4. Create and search restaurants**
+
+**5. Reservations **
+* Users can create, view (index and show), and edit reservations.
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+**6. Ratings/reviews **
+* Users can rate and review restaurants that they have completed reservations with.
+* These ratings and reviews can be viewed and edited.
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+**7. Favorites **
+* Users can select, view and edit their list of favorite restaurants.
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
