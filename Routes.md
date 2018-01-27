@@ -4,19 +4,19 @@
 
 ## API Endpoints
 
-`users`
+**`users`**
 
 `GET api/users/:id` - returns a user
 
 `POST api/users` - sign up
 
-`session`
+**`session`**
 
 `POST api/session` - log in
 
 `DELETE api/session` - log out
 
-`restaurants`
+**`restaurants`**
 
 `GET api/restaurants` - returns all restaurants
 
@@ -28,7 +28,7 @@
 
 `DELETE api/restaurants/:id` - removes a restaurant
 
-`reservations`
+**`reservations`**
 
 `GET api/reservations` - returns all reservation
 
@@ -40,7 +40,7 @@
 
 `DELETE api/reservations/:id` - removes a reservation
 
-`reviews`
+**`reviews`**
 
 `GET api/reviews` - returns all reviews
 
@@ -52,7 +52,7 @@
 
 `DELETE api/reviews/:id` - removes a review
 
-`favorites`
+**`favorites`**
 
 `GET api/favorites` - returns all favorites
 
