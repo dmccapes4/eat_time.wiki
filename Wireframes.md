@@ -1,3 +1,3 @@
-### Splash Page
+### `splash page`
 
 [[images/splash_page.jpg]]
