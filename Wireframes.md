@@ -1,1 +1,1 @@
-[Splash Page](https://drive.google.com/open?id=1dY8jSM0PMJi38RuLapZUJp7vFXprwKBJ)
+![](https://drive.google.com/open?id=1dY8jSM0PMJi38RuLapZUJp7vFXprwKBJ)
