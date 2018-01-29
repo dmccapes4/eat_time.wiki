@@ -4,6 +4,7 @@
 
 ### `session sign in modal`
 
+[[images/user_signin_modal.jpg]]
 
 ### `session sign up modal`
 
