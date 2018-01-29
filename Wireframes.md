@@ -10,10 +10,6 @@
 
 [[images/user_signup_modal.jpg]]
 
-### `restaurant sign up`
-
-[[images/restaurant_signup_modal]]
-
 ### `main page`
 
 [[images/main_page.jpg]]
@@ -21,3 +17,15 @@
 ### `main page with search results`
 
 [[images/main_page_restaurant_list.jpg]]
+
+### `profile page`
+
+[[images/profile_page.jpg]]
+
+###  `past reservations`
+
+[[images/past_reservations.jpg]]
+
+### `review modal`
+
+[[images/review_modal.jpg]]
