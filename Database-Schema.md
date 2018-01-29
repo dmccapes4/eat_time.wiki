@@ -1,4 +1,4 @@
-[users](/users)
+### `users`
 
 | column name     | data type | description               |
 |-----------------|-----------|---------------------------|
@@ -11,7 +11,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-[restaurants](/restaurants)
+### `restaurants`
 
 | column name     | data type | description               |
 |-----------------|-----------|---------------------------|
@@ -24,7 +24,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-[reservations](/reservations)
+### `reservations`
 
 | column name     | data type | description                    |
 |-----------------|-----------|--------------------------------|
@@ -35,7 +35,7 @@
 | time            | string    | not null                       |
 | num_people      | integer   | not null                       |
 
-[reviews](/reviews)
+### `reviews`
 
 | column name     | data type | description                    |
 |-----------------|-----------|--------------------------------|
@@ -44,7 +44,7 @@
 | rating          | integer   | not null                       |
 | body            | string    |                                |
 
-[favorites](/favorites)
+### `favorites`
 
 | column name     | data type | description                    |
 |-----------------|-----------|--------------------------------|
