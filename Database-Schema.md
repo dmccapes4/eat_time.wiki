@@ -33,6 +33,7 @@
 | restaurant_id   | integer   | not null, primary key, indexed |
 | date            | string    | not null                       |
 | time            | string    | not null                       |
+| num_people      | integer   | not null                       |
 
 [reviews](/reviews)
 
