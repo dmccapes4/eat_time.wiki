@@ -10,6 +10,10 @@
 
 [[images/user_signup_modal.jpg]]
 
+### `restaurant sign up modal`
+
+[[images/restaurant_signup_modal.jpg]]
+
 ### `main page`
 
 [[images/main_page.jpg]]
