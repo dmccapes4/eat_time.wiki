@@ -15,7 +15,7 @@
 
 | column name     | data type | description               |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
+| restaurant_id   | integer   | not null, primary key     |
 | name            | string    | not null, indexed         |
 | address         | string    | not null, indexed, unique |
 | state           | string    | not null                  |
@@ -29,7 +29,7 @@
 
 | column name     | data type | description                    |
 |-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary key          |
+| reservation_id  | integer   | not null, primary key          |
 | user_id         | integer   | not null, primary key, indexed |
 | restaurant_id   | integer   | not null, primary key, indexed |
 | date            | string    | not null                       |
@@ -40,7 +40,7 @@
 
 | column name     | data type | description                    |
 |-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary key          |
+| review_id       | integer   | not null, primary key          |
 | reservation_id  | integer   | not null, primary key, indexed |
 | rating          | integer   | not null                       |
 | body            | string    |                                |
@@ -49,7 +49,7 @@
 
 | column name     | data type | description                    |
 |-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary key          |
+| favorite_id     | integer   | not null, primary key          |
 | user_id         | integer   | not null, primary key, indexed |
 | restaurant_id   | integer   | not null, primary key, indexed |
 
