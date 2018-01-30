@@ -1,7 +1,6 @@
 **General**
 + App
  + NavBar
- + Banner
  + MainPage
  + Footer
 
@@ -13,22 +12,14 @@
 + SearchFormContainer
  + SearchForm
 
-**Recently Viewed**
-+ RecentlyViewedContainer
- + RecentlyViewedList
-  + RecentlyViewedListItem
-
 **Restaurant List**
 + RestaurantListContainer
  + RestaurantList
   + RestaurantListItem
 
-**Search Results**
-+ SearchResultsSidebarFormContainer
- + SearchResultsSidebarForm
-+ SearchResultsRestaurantListContainer
- + SearchResultsRestaurantList
-  + SearchResultsRestaurantListItem
+**Restaurant**
++ RestaurantContainer
+ + Restaurant
 
 **Reservation Form**
 + ReservationFormContainer
