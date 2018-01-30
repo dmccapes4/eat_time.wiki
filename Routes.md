@@ -18,7 +18,7 @@
 
 ### **`restaurants`**
 
-`GET api/restaurants` - returns all restaurants
+`GET api/restaurants` - returns all restaurants to be filtered by search params
 
 `GET api/restaurants/:id` - returns a restaurant
 
@@ -61,3 +61,11 @@
 `POST api/favorites` - creates a favorite
 
 `DELETE api/favorites/:id` - removes a favorite
+
+## Front End Routes
+
+`/splash` - the splash page which scrolls down to the home page
+
+`/home` - this page facilitates all of the reservation search/creation
+
+`/profile` - where users can view their past and upcoming reservations as well as manage favorites
