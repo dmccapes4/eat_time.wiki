@@ -21,6 +21,7 @@
 | state           | string    | not null                  |
 | city            | string    | not null, indexed, unique |
 | cuisine         | string    | not null, indexed, unique |
+| max_capacity    | integer   | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
