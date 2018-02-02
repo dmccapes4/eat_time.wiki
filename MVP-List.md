@@ -4,7 +4,8 @@
 
 **3. Hosting on Heroku**
 
-**4. Create and search restaurants**
+**4. Search restaurants**
+* Displays index and show of restaurant results
 
 **5. Reservations**
 
