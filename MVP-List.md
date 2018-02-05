@@ -4,8 +4,11 @@
 
 **3. Hosting on Heroku**
 
-**4. Search restaurants**
+**4. Restaurants**
 * Displays index and show of restaurant results
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 **5. Reservations**
 
@@ -22,8 +25,11 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**7. Favorites**
+**7. Search Restaurants/Reservations**
 
+
+Bonus:
+**Favorites**
 * Users can select, view and edit their list of favorite restaurants.
 * Adequate styling
 * Smooth, bug-free navigation
