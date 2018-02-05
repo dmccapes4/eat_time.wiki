@@ -14,9 +14,9 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**6. Ratings/reviews**
+**6. Ratings**
 
-* Users can rate and review restaurants that they have completed reservations with.
+* Users can rate (and bonus: review) restaurants that they have completed reservations with.
 * These ratings and reviews can be viewed and edited.
 * Adequate styling
 * Smooth, bug-free navigation
